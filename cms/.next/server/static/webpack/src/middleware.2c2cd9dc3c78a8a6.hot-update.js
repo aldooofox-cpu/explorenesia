@@ -1,0 +1,22 @@
+"use strict";
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+self["webpackHotUpdate_N_E"]("src/middleware",{
+
+/***/ "(middleware)/./src/middleware.ts":
+/*!***************************!*\
+  !*** ./src/middleware.ts ***!
+  \***************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   config: () => (/* binding */ config),\n/* harmony export */   middleware: () => (/* binding */ middleware)\n/* harmony export */ });\n/* harmony import */ var next_server__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! next/server */ \"(middleware)/./node_modules/next/dist/esm/api/server.js\");\n\nconst ADMIN_PREFIXES = [\n    \"/admin\"\n];\nfunction middleware(req) {\n    const path = req.nextUrl.pathname;\n    const isAdmin = ADMIN_PREFIXES.some((p)=>path.startsWith(p));\n    if (!isAdmin) return next_server__WEBPACK_IMPORTED_MODULE_0__.NextResponse.next();\n    const loggedIn = req.cookies.get(\"cms_logged_in\")?.value === \"1\";\n    if (!loggedIn) {\n        const url = req.nextUrl.clone();\n        url.pathname = \"/login\";\n        // tidak perlu redirect query next supaya login bisa langsung terlihat\n        return next_server__WEBPACK_IMPORTED_MODULE_0__.NextResponse.redirect(url);\n    }\n    return next_server__WEBPACK_IMPORTED_MODULE_0__.NextResponse.next();\n}\nconst config = {\n    matcher: [\n        \"/admin/:path*\"\n    ]\n};\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKG1pZGRsZXdhcmUpLy4vc3JjL21pZGRsZXdhcmUudHMiLCJtYXBwaW5ncyI6Ijs7Ozs7O0FBQTJDO0FBRzNDLE1BQU1DLGlCQUFpQjtJQUFDO0NBQVM7QUFFMUIsU0FBU0MsV0FBV0MsR0FBZ0I7SUFDekMsTUFBTUMsT0FBT0QsSUFBSUUsT0FBTyxDQUFDQyxRQUFRO0lBQ2pDLE1BQU1DLFVBQVVOLGVBQWVPLElBQUksQ0FBQyxDQUFDQyxJQUFNTCxLQUFLTSxVQUFVLENBQUNEO0lBQzNELElBQUksQ0FBQ0YsU0FBUyxPQUFPUCxxREFBWUEsQ0FBQ1csSUFBSTtJQUV0QyxNQUFNQyxXQUFXVCxJQUFJVSxPQUFPLENBQUNDLEdBQUcsQ0FBQyxrQkFBa0JDLFVBQVU7SUFDN0QsSUFBSSxDQUFDSCxVQUFVO1FBQ2IsTUFBTUksTUFBTWIsSUFBSUUsT0FBTyxDQUFDWSxLQUFLO1FBQzdCRCxJQUFJVixRQUFRLEdBQUc7UUFDZixzRUFBc0U7UUFDdEUsT0FBT04scURBQVlBLENBQUNrQixRQUFRLENBQUNGO0lBQy9CO0lBRUEsT0FBT2hCLHFEQUFZQSxDQUFDVyxJQUFJO0FBQzFCO0FBRU8sTUFBTVEsU0FBUztJQUNwQkMsU0FBUztRQUFDO0tBQWdCO0FBQzVCLEVBQUUiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly9fTl9FLy4vc3JjL21pZGRsZXdhcmUudHM/ZDE5OSJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBOZXh0UmVzcG9uc2UgfSBmcm9tICduZXh0L3NlcnZlcic7XHJcbmltcG9ydCB0eXBlIHsgTmV4dFJlcXVlc3QgfSBmcm9tICduZXh0L3NlcnZlcic7XHJcblxyXG5jb25zdCBBRE1JTl9QUkVGSVhFUyA9IFsnL2FkbWluJ107XHJcblxyXG5leHBvcnQgZnVuY3Rpb24gbWlkZGxld2FyZShyZXE6IE5leHRSZXF1ZXN0KSB7XHJcbiAgY29uc3QgcGF0aCA9IHJlcS5uZXh0VXJsLnBhdGhuYW1lO1xyXG4gIGNvbnN0IGlzQWRtaW4gPSBBRE1JTl9QUkVGSVhFUy5zb21lKChwKSA9PiBwYXRoLnN0YXJ0c1dpdGgocCkpO1xyXG4gIGlmICghaXNBZG1pbikgcmV0dXJuIE5leHRSZXNwb25zZS5uZXh0KCk7XHJcblxyXG4gIGNvbnN0IGxvZ2dlZEluID0gcmVxLmNvb2tpZXMuZ2V0KCdjbXNfbG9nZ2VkX2luJyk/LnZhbHVlID09PSAnMSc7XHJcbiAgaWYgKCFsb2dnZWRJbikge1xyXG4gICAgY29uc3QgdXJsID0gcmVxLm5leHRVcmwuY2xvbmUoKTtcclxuICAgIHVybC5wYXRobmFtZSA9ICcvbG9naW4nO1xyXG4gICAgLy8gdGlkYWsgcGVybHUgcmVkaXJlY3QgcXVlcnkgbmV4dCBzdXBheWEgbG9naW4gYmlzYSBsYW5nc3VuZyB0ZXJsaWhhdFxyXG4gICAgcmV0dXJuIE5leHRSZXNwb25zZS5yZWRpcmVjdCh1cmwpO1xyXG4gIH1cclxuXHJcbiAgcmV0dXJuIE5leHRSZXNwb25zZS5uZXh0KCk7XHJcbn1cclxuXHJcbmV4cG9ydCBjb25zdCBjb25maWcgPSB7XHJcbiAgbWF0Y2hlcjogWycvYWRtaW4vOnBhdGgqJ10sXHJcbn07XHJcblxyXG4iXSwibmFtZXMiOlsiTmV4dFJlc3BvbnNlIiwiQURNSU5fUFJFRklYRVMiLCJtaWRkbGV3YXJlIiwicmVxIiwicGF0aCIsIm5leHRVcmwiLCJwYXRobmFtZSIsImlzQWRtaW4iLCJzb21lIiwicCIsInN0YXJ0c1dpdGgiLCJuZXh0IiwibG9nZ2VkSW4iLCJjb29raWVzIiwiZ2V0IiwidmFsdWUiLCJ1cmwiLCJjbG9uZSIsInJlZGlyZWN0IiwiY29uZmlnIiwibWF0Y2hlciJdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///(middleware)/./src/middleware.ts\n");
+
+/***/ })
+
+});

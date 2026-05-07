@@ -1,12 +1,12 @@
 :root {
-  --bg: #0b1220;
-  --panel: #111b2e;
-  --text: #e6eefc;
-  --muted: #a7b4d6;
-  --primary: #4f8cff;
-  --danger: #ff4d4d;
-  --ok: #2ecc71;
-  --border: rgba(255,255,255,0.12);
+  --bg: #f6f7fb;
+  --panel: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --danger: #ef4444;
+  --ok: #16a34a;
+  --border: rgba(17,24,39,0.12);
 }
 
 html, body {
@@ -15,13 +15,14 @@ html, body {
 
 body {
   margin: 0;
-  background: radial-gradient(1000px 600px at 20% 10%, rgba(79,140,255,0.35), transparent), var(--bg);
+  background: radial-gradient(900px 500px at 20% 10%, rgba(37,99,235,0.12), transparent), var(--bg);
   color: var(--text);
   font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
 }
 
 a {
   color: inherit;
+  text-decoration: none;
 }
 
 .container {
@@ -31,10 +32,11 @@ a {
 }
 
 .panel {
-  background: rgba(17,27,46,0.92);
+  background: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 16px;
+  box-shadow: 0 10px 30px rgba(17,24,39,0.04);
 }
 
 table {
@@ -51,22 +53,29 @@ th, td {
 
 th {
   color: var(--muted);
-  font-weight: 600;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.02em;
 }
 
 input, select, textarea {
   width: 100%;
-  background: rgba(255,255,255,0.04);
+  background: #ffffff;
   border: 1px solid var(--border);
   color: var(--text);
   border-radius: 10px;
-  padding: 10px;
+  padding: 10px 12px;
   outline: none;
 }
 
 textarea {
   min-height: 90px;
   resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: rgba(37,99,235,0.45);
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.12);
 }
 
 .row {
@@ -81,21 +90,23 @@ textarea {
 .col-12 { grid-column: span 12; }
 
 .btn {
-  background: rgba(79,140,255,0.15);
-  border: 1px solid rgba(79,140,255,0.55);
-  color: var(--text);
+  background: rgba(37,99,235,0.08);
+  border: 1px solid rgba(37,99,235,0.35);
+  color: var(--primary);
   border-radius: 10px;
   padding: 10px 12px;
   cursor: pointer;
+  font-weight: 700;
 }
 
 .btn:hover {
-  background: rgba(79,140,255,0.22);
+  background: rgba(37,99,235,0.14);
 }
 
 .btnDanger {
-  background: rgba(255,77,77,0.12);
-  border: 1px solid rgba(255,77,77,0.45);
+  background: rgba(239,68,68,0.08);
+  border: 1px solid rgba(239,68,68,0.35);
+  color: var(--danger);
 }
 
 .badge {
@@ -108,13 +119,13 @@ textarea {
 }
 
 .badgeOk {
-  border-color: rgba(46,204,113,0.5);
-  color: rgba(46,204,113,0.95);
+  border-color: rgba(22,163,74,0.35);
+  color: rgba(22,163,74,0.95);
 }
 
 .badgeWarn {
-  border-color: rgba(255,193,7,0.6);
-  color: rgba(255,193,7,0.95);
+  border-color: rgba(245,158,11,0.35);
+  color: rgba(217,119,6,0.95);
 }
 
 .nav {
@@ -129,13 +140,13 @@ textarea {
   padding: 8px 12px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: rgba(255,255,255,0.03);
+  background: #fff;
   color: var(--text);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .nav a:hover {
-  background: rgba(255,255,255,0.06);
+  background: rgba(17,24,39,0.03);
 }
 
 .cardTitle {
@@ -191,7 +202,7 @@ textarea {
 }
 
 .adminBrandTitle {
-  font-weight: 800;
+  font-weight: 900;
   letter-spacing: 0.2px;
 }
 
@@ -211,12 +222,13 @@ textarea {
   padding: 8px 12px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: rgba(255,255,255,0.03);
-  font-weight: 600;
+  background: #fff;
+  font-weight: 800;
+  color: var(--text);
 }
 
 .adminNav a:hover {
-  background: rgba(255,255,255,0.06);
+  background: rgba(17,24,39,0.03);
 }
 
 .adminHeaderRight {
@@ -224,6 +236,7 @@ textarea {
   gap: 10px;
   align-items: center;
 }
+
 
 
 
